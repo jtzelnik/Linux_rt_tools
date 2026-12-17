@@ -1,0 +1,7 @@
+stress-ng: info:  [12398] setting to a 13 mins, 0 secs run per stressor
+stress-ng: info:  [12398] dispatching hogs: 6 cpu, 2 iomix, 2 vm
+stress-ng: info:  [12398] skipped: 0
+stress-ng: info:  [12398] passed: 10: cpu (6) iomix (2) vm (2)
+stress-ng: info:  [12398] failed: 0
+stress-ng: info:  [12398] metrics untrustworthy: 0
+stress-ng: info:  [12398] successful run completed in 1 min, 2.24 secs

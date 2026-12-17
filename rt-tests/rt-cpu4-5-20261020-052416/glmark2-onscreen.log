@@ -1,0 +1,136 @@
+=======================================================
+    glmark2 2023.01
+=======================================================
+    OpenGL Information
+    GL_VENDOR:      NVIDIA Corporation
+    GL_RENDERER:    NVIDIA Tegra Orin (nvgpu)/integrated
+    GL_VERSION:     OpenGL ES 3.2 NVIDIA 595.78
+    Surface Config: buf=32 r=8 g=8 b=8 a=8 depth=24 stencil=0 samples=0
+    Surface Size:   800x600 windowed
+=======================================================
+[build] use-vbo=false: FPS: 567 FrameTime: 1.765 ms
+[build] use-vbo=true: FPS: 738 FrameTime: 1.356 ms
+[texture] texture-filter=nearest: FPS: 699 FrameTime: 1.431 ms
+[texture] texture-filter=linear: FPS: 779 FrameTime: 1.284 ms
+[texture] texture-filter=mipmap: FPS: 855 FrameTime: 1.171 ms
+[shading] shading=gouraud: FPS: 678 FrameTime: 1.477 ms
+[shading] shading=blinn-phong-inf: FPS: 650 FrameTime: 1.540 ms
+[shading] shading=phong: FPS: 798 FrameTime: 1.254 ms
+[shading] shading=cel: FPS: 866 FrameTime: 1.156 ms
+[bump] bump-render=high-poly: FPS: 535 FrameTime: 1.871 ms
+[bump] bump-render=normals: FPS: 896 FrameTime: 1.116 ms
+[bump] bump-render=height: FPS: 735 FrameTime: 1.362 ms
+[effect2d] kernel=0,1,0;1,-4,1;0,1,0;: FPS: 727 FrameTime: 1.376 ms
+[effect2d] kernel=1,1,1,1,1;1,1,1,1,1;1,1,1,1,1;: FPS: 601 FrameTime: 1.666 ms
+[pulsar] light=false:quads=5:texture=false: FPS: 740 FrameTime: 1.352 ms
+[desktop] blur-radius=5:effect=blur:passes=1:separable=true:windows=4: FPS: 381 FrameTime: 2.627 ms
+[desktop] effect=shadow:windows=4: FPS: 708 FrameTime: 1.414 ms
+[buffer] columns=200:interleave=false:update-dispersion=0.9:update-fraction=0.5:update-method=map: FPS: 197 FrameTime: 5.081 ms
+[buffer] columns=200:interleave=false:update-dispersion=0.9:update-fraction=0.5:update-method=subdata: FPS: 233 FrameTime: 4.298 ms
+[buffer] columns=200:interleave=true:update-dispersion=0.9:update-fraction=0.5:update-method=map: FPS: 256 FrameTime: 3.908 ms
+[ideas] speed=duration: FPS: 639 FrameTime: 1.567 ms
+[jellyfish] <default>: FPS: 678 FrameTime: 1.475 ms
+[terrain] <default>: FPS: 216 FrameTime: 4.637 ms
+[shadow] <default>: FPS: 705 FrameTime: 1.419 ms
+[refract] <default>: FPS: 372 FrameTime: 2.694 ms
+Error: Failed to add fragment shader from file None:
+Error:   0(24) : error C7101: Macro HIGHP_OR_DEFAULT redefined
+Error: 
+[conditionals] fragment-steps=0:vertex-steps=0: Set up failed
+Error: Failed to add fragment shader from file None:
+Error:   0(24) : error C7101: Macro HIGHP_OR_DEFAULT redefined
+Error: 
+[conditionals] fragment-steps=5:vertex-steps=0: Set up failed
+Error: Failed to add fragment shader from file None:
+Error:   0(24) : error C7101: Macro HIGHP_OR_DEFAULT redefined
+Error: 
+[conditionals] fragment-steps=0:vertex-steps=5: Set up failed
+Error: Failed to add fragment shader from file None:
+Error:   0(31) : error C7101: Macro HIGHP_OR_DEFAULT redefined
+Error: 
+[function] fragment-complexity=low:fragment-steps=5: Set up failed
+Error: Failed to add fragment shader from file None:
+Error:   0(32) : error C7101: Macro HIGHP_OR_DEFAULT redefined
+Error: 
+[function] fragment-complexity=medium:fragment-steps=5: Set up failed
+Error: Failed to add fragment shader from file None:
+Error:   0(25) : error C7101: Macro HIGHP_OR_DEFAULT redefined
+Error: 
+[loop] fragment-loop=false:fragment-steps=5:vertex-steps=5: Set up failed
+Error: Failed to add fragment shader from file None:
+Error:   0(25) : error C7101: Macro HIGHP_OR_DEFAULT redefined
+Error: 
+[loop] fragment-steps=5:fragment-uniform=false:vertex-steps=5: Set up failed
+Error: Failed to add fragment shader from file None:
+Error:   0(25) : error C7101: Macro HIGHP_OR_DEFAULT redefined
+Error: 
+[loop] fragment-steps=5:fragment-uniform=true:vertex-steps=5: Set up failed
+[build] use-vbo=false: FPS: 595 FrameTime: 1.682 ms
+[build] use-vbo=true: FPS: 719 FrameTime: 1.391 ms
+[texture] texture-filter=nearest: FPS: 1062 FrameTime: 0.942 ms
+[texture] texture-filter=linear: FPS: 819 FrameTime: 1.222 ms
+[texture] texture-filter=mipmap: FPS: 995 FrameTime: 1.006 ms
+[shading] shading=gouraud: FPS: 704 FrameTime: 1.422 ms
+[shading] shading=blinn-phong-inf: FPS: 733 FrameTime: 1.366 ms
+[shading] shading=phong: FPS: 764 FrameTime: 1.310 ms
+[shading] shading=cel: FPS: 786 FrameTime: 1.273 ms
+[bump] bump-render=high-poly: FPS: 786 FrameTime: 1.272 ms
+[bump] bump-render=normals: FPS: 942 FrameTime: 1.062 ms
+[bump] bump-render=height: FPS: 909 FrameTime: 1.101 ms
+[effect2d] kernel=0,1,0;1,-4,1;0,1,0;: FPS: 787 FrameTime: 1.271 ms
+[effect2d] kernel=1,1,1,1,1;1,1,1,1,1;1,1,1,1,1;: FPS: 643 FrameTime: 1.556 ms
+[pulsar] light=false:quads=5:texture=false: FPS: 862 FrameTime: 1.160 ms
+[desktop] blur-radius=5:effect=blur:passes=1:separable=true:windows=4: FPS: 563 FrameTime: 1.779 ms
+[desktop] effect=shadow:windows=4: FPS: 646 FrameTime: 1.550 ms
+[buffer] columns=200:interleave=false:update-dispersion=0.9:update-fraction=0.5:update-method=map: FPS: 186 FrameTime: 5.379 ms
+[buffer] columns=200:interleave=false:update-dispersion=0.9:update-fraction=0.5:update-method=subdata: FPS: 297 FrameTime: 3.370 ms
+[buffer] columns=200:interleave=true:update-dispersion=0.9:update-fraction=0.5:update-method=map: FPS: 237 FrameTime: 4.237 ms
+[ideas] speed=duration: FPS: 742 FrameTime: 1.348 ms
+[jellyfish] <default>: FPS: 626 FrameTime: 1.599 ms
+[terrain] <default>: FPS: 240 FrameTime: 4.168 ms
+[shadow] <default>: FPS: 728 FrameTime: 1.374 ms
+[refract] <default>: FPS: 405 FrameTime: 2.474 ms
+Error: Failed to add fragment shader from file None:
+Error:   0(24) : error C7101: Macro HIGHP_OR_DEFAULT redefined
+Error: 
+[conditionals] fragment-steps=0:vertex-steps=0: Set up failed
+Error: Failed to add fragment shader from file None:
+Error:   0(24) : error C7101: Macro HIGHP_OR_DEFAULT redefined
+Error: 
+[conditionals] fragment-steps=5:vertex-steps=0: Set up failed
+Error: Failed to add fragment shader from file None:
+Error:   0(24) : error C7101: Macro HIGHP_OR_DEFAULT redefined
+Error: 
+[conditionals] fragment-steps=0:vertex-steps=5: Set up failed
+Error: Failed to add fragment shader from file None:
+Error:   0(31) : error C7101: Macro HIGHP_OR_DEFAULT redefined
+Error: 
+[function] fragment-complexity=low:fragment-steps=5: Set up failed
+Error: Failed to add fragment shader from file None:
+Error:   0(32) : error C7101: Macro HIGHP_OR_DEFAULT redefined
+Error: 
+[function] fragment-complexity=medium:fragment-steps=5: Set up failed
+Error: Failed to add fragment shader from file None:
+Error:   0(25) : error C7101: Macro HIGHP_OR_DEFAULT redefined
+Error: 
+[loop] fragment-loop=false:fragment-steps=5:vertex-steps=5: Set up failed
+Error: Failed to add fragment shader from file None:
+Error:   0(25) : error C7101: Macro HIGHP_OR_DEFAULT redefined
+Error: 
+[loop] fragment-steps=5:fragment-uniform=false:vertex-steps=5: Set up failed
+Error: Failed to add fragment shader from file None:
+Error:   0(25) : error C7101: Macro HIGHP_OR_DEFAULT redefined
+Error: 
+[loop] fragment-steps=5:fragment-uniform=true:vertex-steps=5: Set up failed
+[build] use-vbo=false: FPS: 636 FrameTime: 1.574 ms
+[build] use-vbo=true: FPS: 1022 FrameTime: 0.979 ms
+[texture] texture-filter=nearest: FPS: 753 FrameTime: 1.329 ms
+[texture] texture-filter=linear: FPS: 716 FrameTime: 1.398 ms
+[texture] texture-filter=mipmap: FPS: 872 FrameTime: 1.147 ms
+[shading] shading=gouraud: FPS: 721 FrameTime: 1.387 ms
+[shading] shading=blinn-phong-inf: FPS: 636 FrameTime: 1.573 ms
+[shading] shading=phong: FPS: 748 FrameTime: 1.337 ms
+[shading] shading=cel: FPS: 695 FrameTime: 1.441 ms
+[bump] bump-render=high-poly: FPS: 794 FrameTime: 1.261 ms
+[bump] bump-render=normals: FPS: 677 FrameTime: 1.479 ms
+[bump] bump-render=height:

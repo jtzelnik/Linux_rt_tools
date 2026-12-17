@@ -1,0 +1,4 @@
+# Min Latencies: 00002 00002
+# Avg Latencies: 00006 00006
+# Max Latencies: 00078 00082
+# Histogram Overflows: 00000 00000

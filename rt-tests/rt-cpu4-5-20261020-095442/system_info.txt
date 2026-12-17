@@ -1,0 +1,8 @@
+Date        : Tue Oct 20 09:54:45 AM PDT 2026
+Kernel type : rt
+uname -a    : Linux yahboom 6.8.12-1021-rt-tegra #1 SMP PREEMPT_RT Mon Jun  1 13:27:20 PDT 2026 aarch64 aarch64 aarch64 GNU/Linux
+L4T release : # R39 (release), REVISION: 2.1, GCID: 46758480, BOARD: generic, EABI: aarch64, DATE: Fri Aug  7 05:54:22 AM UTC 2026
+Power mode  : NV Power Mode: MAXN_SUPER
+Duration    : 480 min
+cyclictest  : priority=80 interval=200us cores=4-5
+GPU load    : glmark2-es2

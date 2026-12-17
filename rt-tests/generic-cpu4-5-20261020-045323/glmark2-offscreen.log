@@ -1,0 +1,17 @@
+=======================================================
+    glmark2 2023.01
+=======================================================
+    OpenGL Information
+    GL_VENDOR:      NVIDIA Corporation
+    GL_RENDERER:    NVIDIA Tegra Orin (nvgpu)/integrated
+    GL_VERSION:     OpenGL ES 3.2 NVIDIA 595.78
+    Surface Config: buf=32 r=8 g=8 b=8 a=8 depth=24 stencil=0 samples=0
+    Surface Size:   800x600 windowed
+=======================================================
+[build] use-vbo=false: FPS: 530 FrameTime: 1.890 ms
+[build] use-vbo=true: FPS: 367 FrameTime: 2.731 ms
+[texture] texture-filter=nearest: FPS: 960 FrameTime: 1.042 ms
+[texture] texture-filter=linear: FPS: 1061 FrameTime: 0.943 ms
+[texture] texture-filter=mipmap: FPS: 984 FrameTime: 1.017 ms
+[shading] shading=gouraud: FPS: 1129 FrameTime: 0.886 ms
+[shading] shading=blinn-phong-inf:
