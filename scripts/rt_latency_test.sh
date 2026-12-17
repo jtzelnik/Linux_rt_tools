@@ -8,7 +8,7 @@
 # Run it once on the PREEMPT_RT kernel and once on the generic kernel,
 # then compare the "Max Latencies" lines in the two summaries.
 #
-# What it runs (the "four things"):
+# What it runs:
 #   1. stress-ng    -> CPU + memory + I/O load
 #   2. glmark2      -> GPU load (off-screen, uncapped) + display activity
 #   3. tegrastats   -> logs CPU/GPU usage so you can prove the load was real
@@ -85,7 +85,7 @@ fi
 # The core list is in the name so these runs don't get mixed up with
 # earlier all-core runs.
 TIMESTAMP="$(date +%Y%m%d-%H%M%S)"
-OUTDIR="$HOME/rt-tests/${KERNEL_TYPE}-cpu${TEST_CPUS}-${TIMESTAMP}"
+OUTDIR="$HOME/Linux_rt_tools/rt-tests/${KERNEL_TYPE}-cpu${TEST_CPUS}-${TIMESTAMP}"
 mkdir -p "$OUTDIR"
 
 # Scratch directory for stress-ng's I/O test files (deleted at the end).
