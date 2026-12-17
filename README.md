@@ -87,7 +87,19 @@ What the runs show:
 - **PREEMPT_RT removes the long tail.** On the stock kernel every core exceeded 300 µs. On PREEMPT_RT, five of six cores stayed at or below 65 µs.
 - **Core 0 is the exception.** It still reached 302 µs on PREEMPT_RT, because it handles most hardware interrupts. That is why the later tests measure cores 4 and 5 only.
 - **Long runs are the honest worst case.** The 10-minute runs on cores 4–5 vary from 14 to 80 µs. The 2-hour and 8-hour runs settle at 22–24 µs, and that is the figure to plan around.
-- **The `nohzfull` build was worse** (78–82 µs in 10 minutes) than the stock PREEMPT_RT kernel. The `nofgs` build matched it, at 22 µs over 8 hours.
+- **NVIDIA's PREEMPT_RT kernel was the best option.** Neither custom build beat it (see below).
+
+### Custom kernel builds
+
+I configured and built two PREEMPT_RT kernels from source to see whether I could beat the PREEMPT_RT kernel NVIDIA ships (`6.8.12-1021-rt-tegra`). Under the same test on cores 4–5:
+
+| Kernel | Worst case (µs) |
+|---|---|
+| NVIDIA `rt-tegra` | 24 over 8 h |
+| `rt-tegra-nohzfull` | 82 in 10 min |
+| `rt-tegra-nofgs` | 22 over 8 h |
+
+The `nohzfull` build was clearly worse, and `nofgs` only matched the stock kernel. Since my builds gained nothing, the shipped kernel is the one to use.
 
 The boot parameters (for example `isolcpus`) were not recorded in these logs, so the results don't show which cores were isolated in each run.
 
