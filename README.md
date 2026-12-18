@@ -6,7 +6,6 @@ Tools and measurements for real-time Linux on an NVIDIA Jetson Orin Nano:
 
 - a **C++20 periodic real-time loop template** (`SCHED_FIFO`, locked memory, absolute-deadline timing)
 - a **latency test script** that runs `cyclictest` while the board is under heavy CPU, memory, I/O and GPU load
-- the **results of 11 runs** across the stock kernel, the PREEMPT_RT kernel and two custom PREEMPT_RT builds
 
 **Headline result:** under full CPU and GPU load, the stock kernel's worst-case wake-up latency reached 391 µs on core 4 in a 10-minute run. On PREEMPT_RT, cores 4–5 stayed at or below 24 µs across two 8-hour runs.
 
