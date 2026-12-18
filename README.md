@@ -1,5 +1,7 @@
 # Linux_rt_tools
 
+![jtop dashboard while running test](docs/media/jtop.png)
+
 Tools and measurements for real-time Linux on an NVIDIA Jetson Orin Nano:
 
 - a **C++20 periodic real-time loop template** (`SCHED_FIFO`, locked memory, absolute-deadline timing)
